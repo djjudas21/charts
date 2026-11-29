@@ -1,6 +1,6 @@
 # navidrome
 
-![Version: 6.8.7](https://img.shields.io/badge/Version-6.8.7-informational?style=flat-square) ![AppVersion: 0.64.2](https://img.shields.io/badge/AppVersion-0.64.2-informational?style=flat-square)
+![Version: 6.8.8](https://img.shields.io/badge/Version-6.8.8-informational?style=flat-square) ![AppVersion: 0.65.0](https://img.shields.io/badge/AppVersion-0.65.0-informational?style=flat-square)
 
 Navidrome is an open source web-based music collection server and streamer
 
