@@ -1,10 +1,10 @@
 ---
 apiVersion: v2
 # renovate: datasource=github-releases depName=deluan/navidrome
-appVersion: 0.64.2
+appVersion: 0.65.0
 description: Navidrome is an open source web-based music collection server and streamer
 name: navidrome
-version: 6.8.7
+version: 6.8.8
 kubeVersion: ">=1.16.0-0"
 keywords:
   - navidrome
