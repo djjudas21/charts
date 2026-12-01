@@ -7,6 +7,32 @@ entries:
           description: Update to AdventureLog 0.13.0
     apiVersion: v2
     appVersion: v0.13.1
+    created: "2026-12-01T20:25:03.077536143Z"
+    description: Self-hostable travel tracker and trip planner
+    digest: 6011a688622fc3110a99ec8141418681547e7ece8e094b8dddc550f8e789d93f
+    home: https://github.com/djjudas21/charts/tree/master/charts/adventurelog
+    icon: https://adventurelog.app/adventurelog.svg
+    keywords:
+    - travel
+    - planner
+    - adventure
+    maintainers:
+    - email: djjudas21@users.noreply.github.com
+      name: djjudas21
+    name: adventurelog
+    sources:
+    - https://adventurelog.app/
+    - https://github.com/seanmorley15/AdventureLog
+    type: application
+    urls:
+    - https://github.com/djjudas21/charts/releases/download/adventurelog-0.1.4/adventurelog-0.1.4.tgz
+    version: 0.1.4
+  - annotations:
+      artifacthub.io/changes: |-
+        - kind: changed
+          description: Update to AdventureLog 0.13.0
+    apiVersion: v2
+    appVersion: v0.13.1
     created: "2026-11-09T21:35:42.423479664Z"
     description: Self-hostable travel tracker and trip planner
     digest: fcd34f19c2d1057c806a16049d3963192f045abfb17e6e5ca8d4851d8b20d7a3
@@ -842,6 +868,32 @@ entries:
     - https://github.com/djjudas21/charts/releases/download/dbdump-0.0.8/dbdump-0.0.8.tgz
     version: 0.0.8
   domainmod:
+  - annotations:
+      artifacthub.io/changes: |-
+        - kind: changed
+          description: Switch to use MariaDB Operator to deploy MariaDB
+    apiVersion: v2
+    appVersion: 4.25.0
+    created: "2026-12-01T20:25:03.373595531Z"
+    description: DomainMOD is a self-hosted open source application used to manage
+      your domains and other Internet assets in a central location
+    digest: 941bd61b833095d26d7629686bc34cb4fc9703dc01966ae21b7d3817928b8c84
+    home: https://github.com/djjudas21/charts/tree/master/charts/domainmod
+    icon: https://domainmod.org/images/logo_share_fb.png
+    keywords:
+    - domainmod
+    maintainers:
+    - email: djjudas21@users.noreply.github.com
+      name: djjudas21
+    name: domainmod
+    sources:
+    - https://github.com/domainmod/domainmod
+    - https://domainmod.org/
+    - https://hub.docker.com/r/domainmod/domainmod
+    type: application
+    urls:
+    - https://github.com/djjudas21/charts/releases/download/domainmod-1.0.7/domainmod-1.0.7.tgz
+    version: 1.0.7
   - annotations:
       artifacthub.io/changes: |-
         - kind: changed
@@ -5877,6 +5929,54 @@ entries:
           url: https://raw.githubusercontent.com/daledavies/jump/main/screenshots/screenshot-search.png
     apiVersion: v2
     appVersion: v1.4.1
+    created: "2026-12-01T20:25:03.705426608Z"
+    description: Jump is a self-hosted startpage and real-time status page for your
+      server designed to be simple, stylish, fast and secure.
+    digest: 177af040b66fceff3c65a20ae365082024b4a54d89cb6c355ef681534b1c78e0
+    home: https://github.com/djjudas21/charts/tree/master/charts/jump
+    icon: https://raw.githubusercontent.com/daledavies/jump/main/jumpapp/assets/images/favicon/icon.png
+    keywords:
+    - javascript
+    - docker
+    - php
+    - weather
+    - links
+    - dashboard
+    - home
+    - unsplash
+    - directory
+    - selfhosted
+    - homepage
+    - portal
+    - self-hosted
+    - startpage
+    - start
+    - status-page
+    - selfhosted-apps
+    maintainers:
+    - email: djjudas21@users.noreply.github.com
+      name: djjudas21
+    name: jump
+    sources:
+    - https://github.com/daledavies/jump
+    - https://hub.docker.com/r/daledavies/jump
+    type: application
+    urls:
+    - https://github.com/djjudas21/charts/releases/download/jump-0.1.9/jump-0.1.9.tgz
+    version: 0.1.9
+  - annotations:
+      artifacthub.io/changes: |-
+        - kind: changed
+          description: Update to Jump v1.4.1
+      artifacthub.io/screenshots: |
+        - title: Tag selection
+          url: https://raw.githubusercontent.com/daledavies/jump/main/screenshots/screenshot-tagselection.png
+        - title: Tag page
+          url: https://raw.githubusercontent.com/daledavies/jump/main/screenshots/screenshot-tagpage.png
+        - title: Search
+          url: https://raw.githubusercontent.com/daledavies/jump/main/screenshots/screenshot-search.png
+    apiVersion: v2
+    appVersion: v1.4.1
     created: "2026-10-22T19:47:19.552470497Z"
     description: Jump is a self-hosted startpage and real-time status page for your
       server designed to be simple, stylish, fast and secure.
@@ -8054,6 +8154,37 @@ entries:
     - https://github.com/djjudas21/charts/releases/download/maian-music-0.2.2/maian-music-0.2.2.tgz
     version: 0.2.2
   navidrome:
+  - annotations:
+      artifacthub.io/changes: |-
+        - kind: changed
+          description: Update to Navidrome 0.64.2
+    apiVersion: v2
+    appVersion: 0.65.0
+    created: "2026-12-01T20:25:04.281304197Z"
+    dependencies:
+    - name: common
+      repository: http://bjw-s-labs.github.io/helm-charts/
+      version: 0.2.2
+    description: Navidrome is an open source web-based music collection server and
+      streamer
+    digest: a015679403352d85eb7191ba18143584fc7b7d586d2bba5803c7075d33ed6340
+    home: https://github.com/djjudas21/charts/tree/master/charts/navidrome
+    icon: https://raw.githubusercontent.com/navidrome/navidrome/master/ui/src/icons/android-icon-192x192.png
+    keywords:
+    - navidrome
+    - music
+    - streaming
+    kubeVersion: '>=1.16.0-0'
+    maintainers:
+    - email: djjudas21@users.noreply.github.com
+      name: djjudas21
+    name: navidrome
+    sources:
+    - https://github.com/deluan/navidrome
+    - https://hub.docker.com/r/deluan/navidrome
+    urls:
+    - https://github.com/djjudas21/charts/releases/download/navidrome-6.8.8/navidrome-6.8.8.tgz
+    version: 6.8.8
   - annotations:
       artifacthub.io/changes: |-
         - kind: changed
@@ -14861,4 +14992,4 @@ entries:
     urls:
     - https://github.com/djjudas21/charts/releases/download/wizarr-0.1.1/wizarr-0.1.1.tgz
     version: 0.1.1
-generated: "2026-11-14T13:25:48.153633018Z"
+generated: "2026-12-01T20:25:04.660739588Z"
