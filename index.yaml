@@ -873,6 +873,32 @@ entries:
         - kind: changed
           description: Switch to use MariaDB Operator to deploy MariaDB
     apiVersion: v2
+    appVersion: 4.26.0
+    created: "2026-12-01T20:36:30.584178235Z"
+    description: DomainMOD is a self-hosted open source application used to manage
+      your domains and other Internet assets in a central location
+    digest: c3368264bdb0080c32ef4e774a7039e7021de6812f4f06612c69268ac85ab9f7
+    home: https://github.com/djjudas21/charts/tree/master/charts/domainmod
+    icon: https://domainmod.org/images/logo_share_fb.png
+    keywords:
+    - domainmod
+    maintainers:
+    - email: djjudas21@users.noreply.github.com
+      name: djjudas21
+    name: domainmod
+    sources:
+    - https://github.com/domainmod/domainmod
+    - https://domainmod.org/
+    - https://hub.docker.com/r/domainmod/domainmod
+    type: application
+    urls:
+    - https://github.com/djjudas21/charts/releases/download/domainmod-1.0.8/domainmod-1.0.8.tgz
+    version: 1.0.8
+  - annotations:
+      artifacthub.io/changes: |-
+        - kind: changed
+          description: Switch to use MariaDB Operator to deploy MariaDB
+    apiVersion: v2
     appVersion: 4.25.0
     created: "2026-12-01T20:25:03.373595531Z"
     description: DomainMOD is a self-hosted open source application used to manage
@@ -14992,4 +15018,4 @@ entries:
     urls:
     - https://github.com/djjudas21/charts/releases/download/wizarr-0.1.1/wizarr-0.1.1.tgz
     version: 0.1.1
-generated: "2026-12-01T20:25:04.660739588Z"
+generated: "2026-12-01T20:36:30.58525602Z"
