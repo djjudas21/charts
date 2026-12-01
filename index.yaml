@@ -10192,6 +10192,46 @@ entries:
           description: Drop erroneous v prefix from tag version
       category: Infrastructure
     apiVersion: v2
+    appVersion: 10.16.8
+    created: "2026-12-01T20:52:23.715995528Z"
+    dependencies:
+    - condition: mariadb.enabled
+      name: mariadb
+      repository: https://charts.bitnami.com/bitnami
+      version: ~18
+    - name: valkey
+      repository: https://valkey.io/valkey-helm/
+      version: ~0.7
+    description: A file sharing server that puts the control and security of your
+      own data back into your hands.
+    digest: 9424589350c61cdc7f84cff6c0d05da60bd7e8269c597edc30852d6530d4f3f7
+    home: https://github.com/djjudas21/owncloud-helm
+    icon: https://bitnami.com/assets/stacks/owncloud/img/owncloud-stack-220x234.png
+    keywords:
+    - owncloud
+    - storage
+    - http
+    - web
+    - php
+    - dav
+    maintainers:
+    - email: djjudas21@users.noreply.github.com
+      name: djjudas21
+    name: owncloud
+    sources:
+    - https://hub.docker.com/r/owncloud/server
+    - https://owncloud.org/
+    - https://github.com/owncloud/core
+    type: application
+    urls:
+    - https://github.com/djjudas21/charts/releases/download/owncloud-0.3.29/owncloud-0.3.29.tgz
+    version: 0.3.29
+  - annotations:
+      artifacthub.io/changes: |-
+        - kind: changed
+          description: Drop erroneous v prefix from tag version
+      category: Infrastructure
+    apiVersion: v2
     appVersion: 10.16.7
     created: "2026-11-11T22:21:00.228411863Z"
     dependencies:
@@ -15044,4 +15084,4 @@ entries:
     urls:
     - https://github.com/djjudas21/charts/releases/download/wizarr-0.1.1/wizarr-0.1.1.tgz
     version: 0.1.1
-generated: "2026-12-01T20:47:37.491148531Z"
+generated: "2026-12-01T20:52:23.716606581Z"
