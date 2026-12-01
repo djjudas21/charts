@@ -6,6 +6,32 @@ entries:
         - kind: changed
           description: Update to AdventureLog 0.13.0
     apiVersion: v2
+    appVersion: v0.14.0
+    created: "2026-12-01T20:47:37.490195052Z"
+    description: Self-hostable travel tracker and trip planner
+    digest: 4de499f79c42e8823d3328fb5035e03d1e6fedb81cb4a4437ecdd0fbc38a1f16
+    home: https://github.com/djjudas21/charts/tree/master/charts/adventurelog
+    icon: https://adventurelog.app/adventurelog.svg
+    keywords:
+    - travel
+    - planner
+    - adventure
+    maintainers:
+    - email: djjudas21@users.noreply.github.com
+      name: djjudas21
+    name: adventurelog
+    sources:
+    - https://adventurelog.app/
+    - https://github.com/seanmorley15/AdventureLog
+    type: application
+    urls:
+    - https://github.com/djjudas21/charts/releases/download/adventurelog-0.1.5/adventurelog-0.1.5.tgz
+    version: 0.1.5
+  - annotations:
+      artifacthub.io/changes: |-
+        - kind: changed
+          description: Update to AdventureLog 0.13.0
+    apiVersion: v2
     appVersion: v0.13.1
     created: "2026-12-01T20:25:03.077536143Z"
     description: Self-hostable travel tracker and trip planner
@@ -15018,4 +15044,4 @@ entries:
     urls:
     - https://github.com/djjudas21/charts/releases/download/wizarr-0.1.1/wizarr-0.1.1.tgz
     version: 0.1.1
-generated: "2026-12-01T20:36:30.58525602Z"
+generated: "2026-12-01T20:47:37.491148531Z"
