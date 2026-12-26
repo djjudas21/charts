@@ -7,6 +7,32 @@ entries:
           description: Update to AdventureLog 0.13.0
     apiVersion: v2
     appVersion: v0.14.0
+    created: "2026-12-26T20:56:00.314524936Z"
+    description: Self-hostable travel tracker and trip planner
+    digest: 010c884944ce94ac69cca1f6c17bb9d2bf472221918d832d9d5af54bc7b4519f
+    home: https://github.com/djjudas21/charts/tree/master/charts/adventurelog
+    icon: https://adventurelog.app/adventurelog.svg
+    keywords:
+    - travel
+    - planner
+    - adventure
+    maintainers:
+    - email: djjudas21@users.noreply.github.com
+      name: djjudas21
+    name: adventurelog
+    sources:
+    - https://adventurelog.app/
+    - https://github.com/seanmorley15/AdventureLog
+    type: application
+    urls:
+    - https://github.com/djjudas21/charts/releases/download/adventurelog-0.1.6/adventurelog-0.1.6.tgz
+    version: 0.1.6
+  - annotations:
+      artifacthub.io/changes: |-
+        - kind: changed
+          description: Update to AdventureLog 0.13.0
+    apiVersion: v2
+    appVersion: v0.14.0
     created: "2026-12-01T20:47:37.490195052Z"
     description: Self-hostable travel tracker and trip planner
     digest: 4de499f79c42e8823d3328fb5035e03d1e6fedb81cb4a4437ecdd0fbc38a1f16
@@ -186,6 +212,35 @@ entries:
     - https://github.com/djjudas21/charts/releases/download/alertify-0.1.0/alertify-0.1.0.tgz
     version: 0.1.0
   alertmanager-ntfy:
+  - annotations:
+      artifacthub.io/changes: |-
+        - kind: changed
+          description: Fixed RBAC
+    apiVersion: v2
+    appVersion: 1.0.1
+    created: "2026-12-26T20:56:00.51667607Z"
+    description: Service that forwards Prometheus Alertmanager notifications to ntfy.sh
+    digest: 98bbfe453558a001aa907558e6869f95918a41a1c1c0bfbda260a060ad6a4957
+    home: https://github.com/alexbakker/alertmanager-ntfy
+    icon: https://ntfy.sh/_next/static/media/logo.077f6a13.svg
+    keywords:
+    - prometheus
+    - alertmanager
+    - ntfy
+    - notification
+    - alert
+    maintainers:
+    - email: djjudas21@users.noreply.github.com
+      name: djjudas21
+    name: alertmanager-ntfy
+    sources:
+    - https://github.com/djjudas21/charts/tree/main/charts/alertmanager-ntfy
+    - https://github.com/alexbakker/alertmanager-ntfy
+    - https://ghcr.io/alexbakker/alertmanager-ntfy
+    type: application
+    urls:
+    - https://github.com/djjudas21/charts/releases/download/alertmanager-ntfy-0.1.4/alertmanager-ntfy-0.1.4.tgz
+    version: 0.1.4
   - annotations:
       artifacthub.io/changes: |-
         - kind: changed
@@ -472,6 +527,19 @@ entries:
     - https://github.com/djjudas21/charts/releases/download/autonodelabel-0.0.6/autonodelabel-0.0.6.tgz
     version: 0.0.6
   bearhugmugs:
+  - apiVersion: v2
+    appVersion: 0.1.1
+    created: "2026-12-26T20:56:00.877284035Z"
+    description: A Helm chart for Kubernetes
+    digest: c0dfcb9372aca7ab69c59974887bd304974caf595764774ea1e1515148e81192
+    maintainers:
+    - email: djjudas21@users.noreply.github.com
+      name: djjudas21
+    name: bearhugmugs
+    type: application
+    urls:
+    - https://github.com/djjudas21/charts/releases/download/bearhugmugs-0.1.1/bearhugmugs-0.1.1.tgz
+    version: 0.1.1
   - apiVersion: v2
     appVersion: 0.1.1
     created: "2024-11-19T22:16:24.479617432Z"
@@ -900,6 +968,32 @@ entries:
           description: Switch to use MariaDB Operator to deploy MariaDB
     apiVersion: v2
     appVersion: 4.27.0
+    created: "2026-12-26T20:56:01.27329286Z"
+    description: DomainMOD is a self-hosted open source application used to manage
+      your domains and other Internet assets in a central location
+    digest: a3dab57c3715363334bb28d17e4e9203b98fe355e583730e57a4470655450203
+    home: https://github.com/djjudas21/charts/tree/master/charts/domainmod
+    icon: https://domainmod.org/images/logo_share_fb.png
+    keywords:
+    - domainmod
+    maintainers:
+    - email: djjudas21@users.noreply.github.com
+      name: djjudas21
+    name: domainmod
+    sources:
+    - https://github.com/domainmod/domainmod
+    - https://domainmod.org/
+    - https://hub.docker.com/r/domainmod/domainmod
+    type: application
+    urls:
+    - https://github.com/djjudas21/charts/releases/download/domainmod-1.0.10/domainmod-1.0.10.tgz
+    version: 1.0.10
+  - annotations:
+      artifacthub.io/changes: |-
+        - kind: changed
+          description: Switch to use MariaDB Operator to deploy MariaDB
+    apiVersion: v2
+    appVersion: 4.27.0
     created: "2026-12-01T21:08:30.103864537Z"
     description: DomainMOD is a self-hosted open source application used to manage
       your domains and other Internet assets in a central location
@@ -1217,6 +1311,34 @@ entries:
     - https://github.com/djjudas21/charts/releases/download/domainmod-0.5.3/domainmod-0.5.3.tgz
     version: 0.5.3
   ecowitt-exporter:
+  - annotations:
+      artifacthub.io/changes: |-
+        - kind: changed
+          description: Add location to temperature probes
+    apiVersion: v2
+    appVersion: 2.4.0
+    created: "2026-12-26T20:56:01.478184322Z"
+    description: A Prometheus exporter for Ecowitt weather stations
+    digest: a8e0e99029e496f2bd551367dc8de50fce6b54967e367bf84f95557d38ae951b
+    home: https://github.com/djjudas21/charts/tree/master/charts/ecowitt-exporter
+    icon: https://user-images.githubusercontent.com/7027842/110340181-44219c80-8029-11eb-9baf-6889de873405.png
+    keywords:
+    - ecowitt
+    - weather
+    - helm
+    - prometheus
+    - exporter
+    maintainers:
+    - email: djjudas21@users.noreply.github.com
+      name: djjudas21
+    name: ecowitt-exporter
+    sources:
+    - https://github.com/djjudas21/ecowitt-exporter
+    - https://hub.docker.com/r/djjudas21/ecowitt-exporter
+    type: application
+    urls:
+    - https://github.com/djjudas21/charts/releases/download/ecowitt-exporter-2.2.6/ecowitt-exporter-2.2.6.tgz
+    version: 2.2.6
   - annotations:
       artifacthub.io/changes: |-
         - kind: changed
@@ -3086,6 +3208,38 @@ entries:
           description: Migrate to bjw-s-labs
     apiVersion: v2
     appVersion: v0.0.24
+    created: "2026-12-26T20:56:01.82566989Z"
+    dependencies:
+    - name: common
+      repository: http://bjw-s-labs.github.io/helm-charts/
+      version: 0.2.2
+    description: Self-hosted vehicle expense tracking system with support for multiple
+      users
+    digest: 22d4cfbe1932f6150c19707c36a47e9424d203024b56b459e664e751e3a0bac7
+    home: https://github.com/alfhou/hammond
+    icon: https://github.com/alfhou/hammond/raw/master/ui/src/assets/images/logo.png
+    keywords:
+    - hammond
+    - car
+    - expense
+    - fuel
+    maintainers:
+    - email: djjudas21@users.noreply.github.com
+      name: djjudas21
+    name: hammond
+    sources:
+    - https://github.com/alfhou/hammond
+    - https://hub.docker.com/r/alfhou/hammond
+    type: application
+    urls:
+    - https://github.com/djjudas21/charts/releases/download/hammond-0.3.10/hammond-0.3.10.tgz
+    version: 0.3.10
+  - annotations:
+      artifacthub.io/changes: |-
+        - kind: changed
+          description: Migrate to bjw-s-labs
+    apiVersion: v2
+    appVersion: v0.0.24
     created: "2025-05-06T15:38:10.186989632Z"
     dependencies:
     - name: common
@@ -3637,6 +3791,32 @@ entries:
           description: Migrate to bjw-s-labs
     apiVersion: v2
     appVersion: v24.12.1
+    created: "2026-12-26T20:56:01.999604319Z"
+    dependencies:
+    - name: common
+      repository: http://bjw-s-labs.github.io/helm-charts/
+      version: 0.2.2
+    description: A dead simple static HOMepage for your servER to keep your services
+      on hand, from a simple yaml configuration file.
+    digest: b907bddca1fc489ae1ebda3472a2d81da028836708d0ecf6ffbbadd298194ce5
+    home: https://github.com/djjudas21/charts/tree/master/charts/homer
+    icon: https://raw.githubusercontent.com/bastienwirtz/homer/main/public/logo.png
+    kubeVersion: '>=1.16.0-0'
+    maintainers:
+    - email: djjudas21@users.noreply.github.com
+      name: djjudas21
+    name: homer
+    sources:
+    - https://github.com/bastienwirtz/homer
+    urls:
+    - https://github.com/djjudas21/charts/releases/download/homer-8.2.5/homer-8.2.5.tgz
+    version: 8.2.5
+  - annotations:
+      artifacthub.io/changes: |-
+        - kind: changed
+          description: Migrate to bjw-s-labs
+    apiVersion: v2
+    appVersion: v24.12.1
     created: "2025-05-06T15:38:10.317868503Z"
     dependencies:
     - name: common
@@ -4152,6 +4332,34 @@ entries:
     - https://github.com/djjudas21/charts/releases/download/homer-8.1.0/homer-8.1.0.tgz
     version: 8.1.0
   jellyfin:
+  - annotations:
+      artifacthub.io/changes: |-
+        - kind: changed
+          description: Update to Jellyfin v12.2
+    apiVersion: v2
+    appVersion: "12.4"
+    created: "2026-12-26T20:56:02.166228403Z"
+    description: Your media, your server, your way
+    digest: 9576d31c08ace05f1b4e22cefea1be39d71c6805a06cd1811da8e933ad9b9a20
+    home: https://jellyfin.org/
+    icon: https://raw.githubusercontent.com/jellyfin/jellyfin-ux/master/branding/SVG/icon-transparent.svg
+    keywords:
+    - jellyfin
+    - media-server
+    - plex
+    kubeVersion: '>=1.20.0-0'
+    maintainers:
+    - email: djjudas21@users.noreply.github.com
+      name: djjudas21
+      url: https://github.com/djjudas21
+    name: jellyfin
+    sources:
+    - https://github.com/jellyfin/jellyfin
+    - https://github.com/djjudas21/charts/tree/main/charts/jellyfin
+    type: application
+    urls:
+    - https://github.com/djjudas21/charts/releases/download/jellyfin-4.1.4/jellyfin-4.1.4.tgz
+    version: 4.1.4
   - annotations:
       artifacthub.io/changes: |-
         - kind: changed
@@ -5102,6 +5310,34 @@ entries:
           description: Drop support for Bitnami Postgresql
     apiVersion: v2
     appVersion: 1.1.12
+    created: "2026-12-26T20:56:02.341931555Z"
+    description: Jellystat is a free and open source Statistics App for Jellyfin
+    digest: 4f30acd6c832e6c3b58c57f84bd3e8a8ab159823994da13bcc6260cf14f53c95
+    home: https://github.com/CyferShepard/Jellystat
+    icon: https://raw.githubusercontent.com/CyferShepard/Jellystat/main/public/icon-b-192.png
+    keywords:
+    - jellyfin
+    - media-server
+    - stats
+    - statistics
+    maintainers:
+    - email: djjudas21@users.noreply.github.com
+      name: djjudas21
+      url: https://github.com/djjudas21
+    name: jellystat
+    sources:
+    - https://hub.docker.com/r/cyfershepard/jellystat
+    - https://github.com/djjudas21/charts/tree/main/charts/jellystat
+    type: application
+    urls:
+    - https://github.com/djjudas21/charts/releases/download/jellystat-1.0.4/jellystat-1.0.4.tgz
+    version: 1.0.4
+  - annotations:
+      artifacthub.io/changes: |-
+        - kind: changed
+          description: Drop support for Bitnami Postgresql
+    apiVersion: v2
+    appVersion: 1.1.12
     created: "2026-10-23T20:23:25.000974254Z"
     description: Jellystat is a free and open source Statistics App for Jellyfin
     digest: 6a09e086741060d7e5231263b1cecde63795e3685281870d31bf866c4490eca0
@@ -5578,6 +5814,35 @@ entries:
           description: Update to Joplin server v3.7.3
     apiVersion: v2
     appVersion: 3.7.3
+    created: "2026-12-26T20:56:02.516474656Z"
+    dependencies:
+    - name: common
+      repository: http://bjw-s-labs.github.io/helm-charts/
+      version: 0.2.2
+    description: This server allows you to sync any Joplin client
+    digest: 5f3a4fa1f7a69d1e1909e11d12a49cba9b038dcb3d26ab34c6797b9e6d4a84ba
+    home: https://github.com/djjudas21/charts/tree/master/charts/joplin-server
+    icon: https://raw.githubusercontent.com/laurent22/joplin/master/Assets/LinuxIcons/256x256.png?raw=true
+    keywords:
+    - joplin
+    - notes
+    maintainers:
+    - email: djjudas21@users.noreply.github.com
+      name: djjudas21
+    name: joplin-server
+    sources:
+    - https://github.com/laurent22/joplin/tree/dev/packages/server
+    - https://github.com/laurent22/joplin
+    - https://hub.docker.com/r/joplin/server
+    urls:
+    - https://github.com/djjudas21/charts/releases/download/joplin-server-6.0.2/joplin-server-6.0.2.tgz
+    version: 6.0.2
+  - annotations:
+      artifacthub.io/changes: |-
+        - kind: changed
+          description: Update to Joplin server v3.7.3
+    apiVersion: v2
+    appVersion: 3.7.3
     created: "2026-10-30T22:11:44.77733279Z"
     dependencies:
     - name: common
@@ -5994,6 +6259,54 @@ entries:
     - https://github.com/djjudas21/charts/releases/download/joplin-server-5.4.0/joplin-server-5.4.0.tgz
     version: 5.4.0
   jump:
+  - annotations:
+      artifacthub.io/changes: |-
+        - kind: changed
+          description: Update to Jump v1.4.1
+      artifacthub.io/screenshots: |
+        - title: Tag selection
+          url: https://raw.githubusercontent.com/daledavies/jump/main/screenshots/screenshot-tagselection.png
+        - title: Tag page
+          url: https://raw.githubusercontent.com/daledavies/jump/main/screenshots/screenshot-tagpage.png
+        - title: Search
+          url: https://raw.githubusercontent.com/daledavies/jump/main/screenshots/screenshot-search.png
+    apiVersion: v2
+    appVersion: v1.4.1
+    created: "2026-12-26T20:56:02.713542307Z"
+    description: Jump is a self-hosted startpage and real-time status page for your
+      server designed to be simple, stylish, fast and secure.
+    digest: 79ced5365dde23ce60ba115e1a29ec001bdb6c556e1c97b8266a1c183d140909
+    home: https://github.com/djjudas21/charts/tree/master/charts/jump
+    icon: https://raw.githubusercontent.com/daledavies/jump/main/jumpapp/assets/images/favicon/icon.png
+    keywords:
+    - javascript
+    - docker
+    - php
+    - weather
+    - links
+    - dashboard
+    - home
+    - unsplash
+    - directory
+    - selfhosted
+    - homepage
+    - portal
+    - self-hosted
+    - startpage
+    - start
+    - status-page
+    - selfhosted-apps
+    maintainers:
+    - email: djjudas21@users.noreply.github.com
+      name: djjudas21
+    name: jump
+    sources:
+    - https://github.com/daledavies/jump
+    - https://hub.docker.com/r/daledavies/jump
+    type: application
+    urls:
+    - https://github.com/djjudas21/charts/releases/download/jump-0.1.10/jump-0.1.10.tgz
+    version: 0.1.10
   - annotations:
       artifacthub.io/changes: |-
         - kind: changed
@@ -8238,6 +8551,37 @@ entries:
           description: Update to Navidrome 0.64.2
     apiVersion: v2
     appVersion: 0.65.0
+    created: "2026-12-26T20:56:03.065663722Z"
+    dependencies:
+    - name: common
+      repository: http://bjw-s-labs.github.io/helm-charts/
+      version: 0.2.2
+    description: Navidrome is an open source web-based music collection server and
+      streamer
+    digest: 1ea7049ca64d2baa351b33e956957eb78468b5e12d2769b0ce306b18bb34f07b
+    home: https://github.com/djjudas21/charts/tree/master/charts/navidrome
+    icon: https://raw.githubusercontent.com/navidrome/navidrome/master/ui/src/icons/android-icon-192x192.png
+    keywords:
+    - navidrome
+    - music
+    - streaming
+    kubeVersion: '>=1.16.0-0'
+    maintainers:
+    - email: djjudas21@users.noreply.github.com
+      name: djjudas21
+    name: navidrome
+    sources:
+    - https://github.com/deluan/navidrome
+    - https://hub.docker.com/r/deluan/navidrome
+    urls:
+    - https://github.com/djjudas21/charts/releases/download/navidrome-6.8.9/navidrome-6.8.9.tgz
+    version: 6.8.9
+  - annotations:
+      artifacthub.io/changes: |-
+        - kind: changed
+          description: Update to Navidrome 0.64.2
+    apiVersion: v2
+    appVersion: 0.65.0
     created: "2026-12-01T20:25:04.281304197Z"
     dependencies:
     - name: common
@@ -9411,6 +9755,33 @@ entries:
     - https://github.com/djjudas21/charts/releases/download/navidrome-6.5.0/navidrome-6.5.0.tgz
     version: 6.5.0
   nova-exporter:
+  - annotations:
+      artifacthub.io/changes: |-
+        - kind: changed
+          description: Update to nova-exporter 0.0.10
+    apiVersion: v2
+    appVersion: 0.0.10
+    created: "2026-12-26T20:56:03.299813753Z"
+    description: A Prometheus exporter for Fairwinds Nova
+    digest: 18124093caea0ec3030beb64aa26cdb3f5272f99d3460870415ad155fa917fb6
+    home: https://github.com/djjudas21/charts/tree/master/charts/nova-exporter
+    icon: https://raw.githubusercontent.com/FairwindsOps/nova/master/img/logo.png
+    keywords:
+    - nova
+    - helm
+    - prometheus
+    - exporter
+    maintainers:
+    - email: djjudas21@users.noreply.github.com
+      name: djjudas21
+    name: nova-exporter
+    sources:
+    - https://github.com/djjudas21/nova-exporter
+    - https://hub.docker.com/r/djjudas21/nova-exporter
+    type: application
+    urls:
+    - https://github.com/djjudas21/charts/releases/download/nova-exporter-0.1.17/nova-exporter-0.1.17.tgz
+    version: 0.1.17
   - annotations:
       artifacthub.io/changes: |-
         - kind: changed
@@ -12891,6 +13262,26 @@ entries:
   smokeping:
   - apiVersion: v2
     appVersion: 2.8.2
+    created: "2026-12-26T20:56:03.670699298Z"
+    description: SmokePing is a latency logging and graphing and alerting system
+    digest: 413bb5a639821eba53c41f6a983a76b345199480e28b90ca1bcdde42f5210bc0
+    home: https://oss.oetiker.ch/smokeping/
+    icon: https://raw.githubusercontent.com/RubxKube/charts/main/img/smokeping-logo.png
+    keywords:
+    - smokeping
+    maintainers:
+    - email: djjudas21@users.noreply.github.com
+      name: djjudas21
+      url: https://github.com/djjudas21
+    name: smokeping
+    sources:
+    - https://github.com/oetiker/SmokePing
+    type: application
+    urls:
+    - https://github.com/djjudas21/charts/releases/download/smokeping-0.1.4/smokeping-0.1.4.tgz
+    version: 0.1.4
+  - apiVersion: v2
+    appVersion: 2.8.2
     created: "2024-11-25T21:34:14.360891111Z"
     description: SmokePing is a latency logging and graphing and alerting system
     digest: d4f7e59855c9f0f1a9340e4cb4f5343b7857d80f2ff597fb7109a6ef7b9fa93f
@@ -13491,6 +13882,32 @@ entries:
     - https://github.com/djjudas21/charts/releases/download/spoolman-0.1.0/spoolman-0.1.0.tgz
     version: 0.1.0
   truecommand:
+  - annotations:
+      artifacthub.io/changes: |-
+        - kind: changed
+          description: Initial release
+    apiVersion: v2
+    appVersion: 3.2.0
+    created: "2026-12-26T20:56:04.01598912Z"
+    description: Manage TrueNAS Fleet All From One Place
+    digest: 0eaa4642eafb52f5e2bae2a941823f5b04266ab013697f00a5d986b44156b760
+    home: https://github.com/djjudas21/charts/tree/master/charts/truecommand
+    icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/truecommand.png
+    keywords:
+    - truenas
+    - truecommand
+    - ixsystems
+    - nas
+    maintainers:
+    - email: djjudas21@users.noreply.github.com
+      name: djjudas21
+    name: truecommand
+    sources:
+    - https://github.com/iXsystems/TrueCommand-install
+    type: application
+    urls:
+    - https://github.com/djjudas21/charts/releases/download/truecommand-0.1.1/truecommand-0.1.1.tgz
+    version: 0.1.1
   - annotations:
       artifacthub.io/changes: |-
         - kind: changed
@@ -14135,6 +14552,38 @@ entries:
     - https://github.com/djjudas21/charts/releases/download/vikunja-6.1.2/vikunja-6.1.2.tgz
     version: 6.1.2
   webtrees:
+  - annotations:
+      artifacthub.io/changes: |-
+        - kind: changed
+          description: Update to Webtrees v2.1.26
+    apiVersion: v2
+    appVersion: 2.2.7
+    created: "2026-12-26T20:56:04.195102314Z"
+    dependencies:
+    - condition: mariadb.enabled
+      name: mariadb
+      repository: https://charts.bitnami.com/bitnami
+      version: ~18
+    description: Open-source online collaborative genealogy application
+    digest: d25a719e2aa9fd18b3fe342486517ae26f84c1bc38e07421198a5fa40a10694b
+    home: https://github.com/djjudas21/charts/tree/master/charts/webtrees
+    icon: https://raw.githubusercontent.com/fisharebest/webtrees/main/resources/img/webtrees-icon.png
+    keywords:
+    - webtrees
+    - genealogy
+    - family-tree
+    - ancestry
+    kubeVersion: '>=1.16.0-0'
+    maintainers:
+    - email: djjudas21@users.noreply.github.com
+      name: djjudas21
+    name: webtrees
+    sources:
+    - https://github.com/fisharebest/webtrees
+    - https://github.com/NathanVaughn/webtrees-docker
+    urls:
+    - https://github.com/djjudas21/charts/releases/download/webtrees-3.0.2/webtrees-3.0.2.tgz
+    version: 3.0.2
   - annotations:
       artifacthub.io/changes: |-
         - kind: changed
@@ -14956,6 +15405,38 @@ entries:
           description: Initial release
     apiVersion: v2
     appVersion: 4.2.0-beta.3
+    created: "2026-12-26T20:56:04.364782771Z"
+    description: Wizarr is an advanced user invitation and management system for Jellyfin,
+      Plex, Emby etc.
+    digest: 8637c7a2f806de25c83ef9660691f36e7194d2488be61a11ba893aa77c6927bf
+    home: https://github.com/wizarrrr/wizarr
+    icon: https://raw.githubusercontent.com/Wizarrrr/wizarr/master/apps/wizarr-frontend/src/assets/img/wizard.png
+    keywords:
+    - jellyfin
+    - plex
+    - emby
+    - jellyseerr
+    - overseerr
+    - ombi
+    - invite
+    maintainers:
+    - email: djjudas21@users.noreply.github.com
+      name: djjudas21
+      url: https://github.com/djjudas21
+    name: wizarr
+    sources:
+    - https://github.com/wizarrrr/wizarr/pkgs/container/wizarr
+    - https://github.com/djjudas21/charts/tree/main/charts/wizarr
+    type: application
+    urls:
+    - https://github.com/djjudas21/charts/releases/download/wizarr-0.1.7/wizarr-0.1.7.tgz
+    version: 0.1.7
+  - annotations:
+      artifacthub.io/changes: |-
+        - kind: changed
+          description: Initial release
+    apiVersion: v2
+    appVersion: 4.2.0-beta.3
     created: "2026-10-22T19:47:21.01215137Z"
     description: Wizarr is an advanced user invitation and management system for Jellyfin,
       Plex, Emby etc.
@@ -15110,4 +15591,4 @@ entries:
     urls:
     - https://github.com/djjudas21/charts/releases/download/wizarr-0.1.1/wizarr-0.1.1.tgz
     version: 0.1.1
-generated: "2026-12-01T21:08:30.104411383Z"
+generated: "2026-12-26T20:56:04.36661543Z"
