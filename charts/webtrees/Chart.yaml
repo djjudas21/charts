@@ -1,10 +1,10 @@
 ---
 apiVersion: v2
 # renovate: datasource=github-releases depName=NathanVaughn/webtrees-docker
-appVersion: 2.2.6
+appVersion: 2.2.7
 description: Open-source online collaborative genealogy application
 name: webtrees
-version: 3.0.1
+version: 3.0.2
 kubeVersion: ">=1.16.0-0"
 keywords:
   - webtrees
